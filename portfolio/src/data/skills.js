@@ -1,11 +1,15 @@
 const skillsData = [
   {
-    title: "Frontend",
+    title: "Full Stack Developer",
     skills: [
       "HTML5",
       "CSS3",
       "JavaScript",
       "React",
+       "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Backend Development",
       "Responsive Design",
       
     ]
@@ -22,11 +26,9 @@ const skillsData = [
   {
     title: "Currently Learning",
     skills: [
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "UI/UX Design",
-      "Backend Development"
+     "Bootstrap",
+      "Tailwind CSS",
+      
     ]
   }
 ];

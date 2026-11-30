@@ -136,8 +136,7 @@ const Hero = () => {
 
           <h2>
 
-            Frontend Developer
-
+         MERN Stack Developer 
           </h2>
 
 

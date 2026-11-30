@@ -13,11 +13,11 @@ const Skills = () => {
           </h2>
 
           <p className="section-description">
-            My primary focus is frontend development, where I enjoy building
-            responsive, accessible, and user-friendly web applications. Alongside
-            that, I'm continuously learning backend development and UI/UX design
-            to broaden my skill set and become a more versatile developer.
-          </p>
+I build full-stack web applications, from responsive, accessible
+interfaces with React to REST APIs and databases using Node.js, Express.js,
+and MongoDB. Alongside development, I'm learning UI/UX design to make
+what I build more intuitive and polished.
+</p>
         </div>
 
         <div className="skills-grid">

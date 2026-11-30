@@ -4,23 +4,17 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 const Footer = () => {
   return (
     <footer className="footer">
-
       <div className="container">
-
         <div className="footer-content">
-
           <div>
             <h3>Aman Kumar Jha</h3>
-
             <p>
-              Frontend Developer building modern,
-              responsive web experiences.
+              Full-Stack Developer building modern, responsive web
+              applications from interface to database.
             </p>
           </div>
 
-
           <div className="footer-links">
-
             <a
               href="https://github.com/amanjha240695-ops"
               target="_blank"
@@ -36,14 +30,10 @@ const Footer = () => {
             >
               <FaLinkedin />
             </a>
-
           </div>
-
         </div>
 
-
         <div className="footer-bottom">
-
           <p>
             © 2026 Aman Kumar Jha. All rights reserved.
           </p>
@@ -51,11 +41,8 @@ const Footer = () => {
           <p>
             Built with React + Vite
           </p>
-
         </div>
-
       </div>
-
     </footer>
   );
 };

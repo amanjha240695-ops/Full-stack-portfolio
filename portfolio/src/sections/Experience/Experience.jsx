@@ -10,7 +10,6 @@ const Experience = () => {
   return (
     <section className="experience section" id="experience">
       <div className="container">
-
         <div className="section-heading">
           <span className="section-tag">Experience</span>
 
@@ -19,25 +18,26 @@ const Experience = () => {
           </h2>
 
           <p>
-            As a fresher, I have developed practical frontend skills by building
-            real-world projects, solving development challenges, and creating
-            responsive user interfaces.
+            As a fresher, I have developed practical full-stack skills by
+            building real-world projects, solving development challenges, and
+            creating complete web applications from the interface to the
+            database.
           </p>
         </div>
 
         <div className="experience-grid">
-
           <article className="experience-card">
             <div className="experience-icon">
               <FaCode />
             </div>
 
-            <h3>Frontend Development Journey</h3>
+            <h3>Full-Stack Development Journey</h3>
 
             <p>
               Started my web development journey by learning HTML, CSS,
-              JavaScript, and React. Focused on building responsive, modern,
-              and user-friendly web applications.
+              JavaScript, and React, then moved on to backend development with
+              Node.js, Express.js, and MongoDB. Focused on building responsive,
+              modern, and user-friendly web applications.
             </p>
           </article>
 
@@ -50,8 +50,8 @@ const Experience = () => {
 
             <p>
               Built multiple frontend and full-stack projects that strengthened
-              my problem-solving skills, component architecture, responsive
-              design, and clean coding practices.
+              my problem-solving skills, component architecture, API design,
+              responsive design, and clean coding practices.
             </p>
           </article>
 
@@ -63,9 +63,9 @@ const Experience = () => {
             <h3>Hands-on Development</h3>
 
             <p>
-              Experienced in creating reusable React components, integrating
-              REST APIs, using Git & GitHub, debugging applications, and
-              optimizing responsive user interfaces.
+              Experienced in creating reusable React components, building and
+              integrating REST APIs, working with MongoDB, using Git & GitHub,
+              and debugging applications end to end.
             </p>
           </article>
 
@@ -77,14 +77,12 @@ const Experience = () => {
             <h3>Open for Opportunities</h3>
 
             <p>
-              Currently looking for a Frontend Developer Internship or
-              entry-level Frontend Developer role where I can contribute,
+              Currently looking for a Full-Stack Developer Internship or
+              entry-level Full-Stack Developer role where I can contribute,
               collaborate, and continue growing as a developer.
             </p>
           </article>
-
         </div>
-
       </div>
     </section>
   );

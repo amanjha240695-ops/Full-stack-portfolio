@@ -19,8 +19,19 @@ const projectsData = [
     github:"https://github.com/amanjha240695-ops/Full-stack-portfolio",
     featured:true
   },
-   {
+  {
     id:3,
+    title:"Realestate",
+    description:"A full-stack real estate marketplace designed to eliminate off-platform fraud and build transaction trust. Engineered a dual-sided 5% refundable escrow workflow via Razorpay where buyers initiate a pending deal and sellers verify it with a matching deposit. Built with React, Node.js, Express, Prisma, and PostgreSQL, featuring KYC verification, privacy-monitored in-app messaging, Cloudinary multi-image uploads, an admin deal vault, and direct integration with the Accountra financial calculator suite.",
+    image:"https://res.cloudinary.com/dvn3f6gja/image/upload/v1796404025/logo-real-estate-with-building-building-with-blue-roof_885060-73_amxeam.jpg",
+    tech: ["React+Vite", "Node.js+Express.js", "MongoDB", "Razorpay", "Cloudinary", "Multer", "JWT"],
+    live:"https://client-green-three-16.vercel.app/",
+    github:"https://github.com/amanjha240695-ops/Real-state",
+    featured:true
+  },
+
+   {
+    id:4,
     title:"joblens",
     description:"JobLens — AI-Powered Job & Internship Analyzer",
     image:"https://res.cloudinary.com/dvn3f6gja/image/upload/v1787899777/Gemini_Generated_Image_95a0em95a0em95a0_oldofj.png",
@@ -31,7 +42,7 @@ const projectsData = [
   },
 
   {
-  id: 4,
+  id: 5,
   title: "Airbnb Clone",
   description: "A responsive clone of the Airbnb website built with React, featuring property listings, search functionality, and a user-friendly interface.",
   image: "https://res.cloudinary.com/dvn3f6gja/image/upload/v1795964712/airbnb_vertical_lockup_web_mhupqk.png",
@@ -41,7 +52,7 @@ const projectsData = [
   featured: true,
 },
  {
-    id:5,
+    id:6,
     title:"carehub",
     description:"It is website made for medical checkup and health laboratory",
     image:"https://res.cloudinary.com/dvn3f6gja/image/upload/v1774174352/video-placeholder_cwygwo.png",
@@ -52,7 +63,7 @@ const projectsData = [
   },
 
   {
-    id:6,
+    id:7,
     title:"Zomato clone",
     description:"Built a desktop-only clone of the Zomato landing page using HTML and CSS to strengthen my understanding of layouts, styling, and page structure.",
     image:"https://res.cloudinary.com/dvn3f6gja/image/upload/v1774173957/wjxdrpn49ebvfmuporzm_mnps7n.jpg",
@@ -63,7 +74,7 @@ const projectsData = [
   },
  
      {
-    id: 7,
+    id: 8,
     title: "Portfolio Website",
     description: "A modern responsive portfolio built with React featuring dark/light mode and a clean UI.",
     image: "https://res.cloudinary.com/dvn3f6gja/image/upload/v1775916605/ebea21189617081.65ae6f1e33829_ufpucv.jpg",
@@ -73,7 +84,7 @@ const projectsData = [
     featured: true,
   },
     {
-    id: 8,
+    id: 9,
     title: "SmartAdmin Dashboard",
     description: "A dashboard contaning  ",
     image: "https://res.cloudinary.com/dvn3f6gja/image/upload/v1784301757/ChatGPT_Image_Jul_17_2026_08_52_22_PM_kgiscn.png",
